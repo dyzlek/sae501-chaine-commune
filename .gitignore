@@ -1,0 +1,10 @@
+# Aucun secret dans ce dépôt
+.env
+.env.*
+*.key
+*auth-key*
+secrets/
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
